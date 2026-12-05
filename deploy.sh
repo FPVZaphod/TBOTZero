@@ -36,7 +36,8 @@ case "${1:-help}" in
   push)    push ;;
   package) python3 scripts/build_deb.py ;;
   deb)     out=$(python3 scripts/build_deb.py | awk '{print $1}')
-           scp -q "$out" "$HOST:/tmp/tbotzero.deb"; "${SSH[@]}" 'apt-get install -y --reinstall /tmp/tbotzero.deb && rm -f /tmp/tbotzero.deb' ;;
+           scp -q "$out" "$HOST:/var/tmp/tbotzero.deb"          # not /tmp: that is a tmpfs in the small RAM
+           "${SSH[@]}" 'apt-get install -y --reinstall --allow-downgrades /var/tmp/tbotzero.deb; rm -f /var/tmp/tbotzero.deb' ;;
   install) push; "${SSH[@]}" "TBOT_USER=$APP_USER bash $DIR/scripts/install.sh" ;;
   run)     stop_app; sleep 1
            "${SSH[@]}" "runuser -u $APP_USER -- env HOME=/home/$APP_USER setsid nohup $DIR/launcher/run-tbotzero.sh >/dev/null 2>&1 < /dev/null &"
