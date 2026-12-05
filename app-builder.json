@@ -1,0 +1,46 @@
+{
+  "app_name": "TBOT Composer Zero",
+  "package_name": "tbotzero",
+  "version": "1.0.0",
+  "bin_name": "tbotzero",
+  "description": "Song builder from the C64 game To Be on Top (unofficial fan project)",
+  "store": {
+    "summary": "Build songs from the parts of the C64 game To Be on Top (unofficial fan project)",
+    "description": "In the C64 game To Be on Top (Rainbow Arts, 1987, music by Chris Hülsbeck) you put your own hit together from parts: bass, accompaniment, melody, sequence and drums, 16 variations each, with four synthesizer sounds per voice. TBOT Composer Zero brings this song builder to the CardputerZero, with the original music rendered from the game. Pick the parts on a compact 45x10 character screen, mute or solo tracks and watch the level meters. Play the five sample pads of the Rainbow-TV studio live with the arrow keys and Space, record them in time with the beat and switch the recording on or off. The jukebox plays the ten songs of the game's Top-Ten. Songs are saved on the device and can be shared as short text codes, compatible with the TBOT Composer app for iPhone, iPad and Mac. Everything is operated with the built-in keyboard; hold Esc for 2 seconds to leave. This is an unofficial fan project. It is not affiliated with or endorsed by Rainbow Arts or Chris Hülsbeck; the music and samples belong to their respective owners.",
+    "locales": {
+      "ja": {
+        "summary": "C64 の名作 To Be on Top のパーツで曲を作る(非公式ファンプロジェクト)"
+      },
+      "zh-CN": {
+        "summary": "用 C64 经典游戏 To Be on Top 的片段组合歌曲(非官方粉丝项目)"
+      }
+    },
+    "icon": "assets-store/store-icon.png",
+    "screenshots": [
+      "screenshot/01-composer.png",
+      "screenshot/02-live.png",
+      "screenshot/03-jukebox.png",
+      "screenshot/04-songs.png"
+    ],
+    "categories": [
+      "Creative & Office",
+      "Games"
+    ],
+    "permissions": {
+      "camera": false,
+      "microphone": false,
+      "imu": false,
+      "network": false,
+      "additional_hardware": false,
+      "background_service": false,
+      "external_display": false
+    },
+    "author": {
+      "display_name": "FPVZaphod",
+      "github": "FPVZaphod"
+    },
+    "source_repo": "https://github.com/FPVZaphod/TBOTZero",
+    "license": "MIT (code); music and samples from the game belong to their owners",
+    "share_code": "TBOT"
+  }
+}

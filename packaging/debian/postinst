@@ -1,0 +1,17 @@
+#!/bin/sh
+# postinst: display, keyboard and sound access for the launcher user. Nothing is started, the launcher is not
+# restarted (the store runs inside it) and reads the new menu entry by itself.
+set -e
+
+case "$1" in
+configure)
+    LAUNCHER_USER="$(getent passwd 1000 | cut -d: -f1)"
+    if [ -n "$LAUNCHER_USER" ]; then
+        for g in video input audio; do
+            if getent group "$g" >/dev/null 2>&1; then usermod -aG "$g" "$LAUNCHER_USER" || true; fi
+        done
+    fi
+    ;;
+esac
+
+exit 0

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=TBOT Composer Zero
+Comment=Song builder from the C64 game To Be on Top (unofficial)
+Exec=/usr/share/APPLaunch/bin/tbotzero
+Terminal=false
+Sysplause=true
+Categories=Audio;Music;
+Icon=share/images/tbotzero.png
